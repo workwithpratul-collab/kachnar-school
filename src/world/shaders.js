@@ -29,11 +29,12 @@ vec3 tone(vec3 c){
 float tex(vec2 u){ return texture(grain,u).r*.62+texture(grain,u*.27+.4).r*.38; }
 void main(){
   if(rise<1.&&vK==4&&vP.z>rise*rise*22.+sin(vP.x*.8)*.12-.13) discard;
+  if(vK!=3&&vP.y<-9.4) discard; // the cut front edge of the sheet
   if(bloom<1.&&vK!=3&&vK!=4){ if(length(vP.xy-vec2(0.,1.))/5.6+tex(vP.xy*.22)*.35-.12>bloom*1.25) discard; }
   vec3 l=texture(light,vL).rgb; l=l*l*top; vec3 n=normalize(vN); if(!gl_FrontFacing) n=-n;
   vec3 c=vC; vec2 u=vU*2.1;
   float facing=max(dot(n,sunDir),0.);
-  if(vK==3||vK==4){ l=day*mix(vec3(1.),clamp(l/(vK==3?base:baseSky),vK==4?.8:.0,1.15),open); u=vK==3?vP.xy*2.1*.5:vec2(vP.x,vP.z)*.9; }
+  if(vK==3||vK==4){ l=day*mix(vec3(1.),clamp(l/(vK==3?base:baseSky),vK==4?.8:.0,1.15),open*(vK==3?smoothstep(-9.4,-8.2,vP.y):1.)); u=vK==3?vP.xy*2.1*.5:vec2(vP.x,vP.z)*.9; }
   else { l*=day/base; l=mix(l,day*(.34+.8*facing),vT*.85); }
   if(vK==1){ l*=.72+.5*max(n.z,0.); }
   if(vK==5) c=tint;
