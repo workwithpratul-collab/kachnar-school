@@ -1,0 +1,1390 @@
+{
+ "site.title": {
+  "en": "Kachnar School, Raipur | CBSE day school, Nursery to Class 12 (concept)",
+  "hi": "कचनार स्कूल, रायपुर | सीबीएसई डे स्कूल, नर्सरी से कक्षा 12 (कॉन्सेप्ट)"
+ },
+ "site.desc": {
+  "en": "Walk through one school day, bell by bell. Pick your child's class and see their timetable, full yearly fee, bus stop and how to visit.",
+  "hi": "एक पूरा स्कूल दिन देखिए, घंटी दर घंटी। अपने बच्चे की कक्षा चुनिए और समय, पूरी सालाना फीस, बस स्टॉप और स्कूल देखने का तरीका जानिए।"
+ },
+ "name": {
+  "en": "Kachnar School",
+  "hi": "कचनार स्कूल"
+ },
+ "city": {
+  "en": "Raipur",
+  "hi": "रायपुर"
+ },
+ "skip": {
+  "en": "Skip to everything in plain text",
+  "hi": "सारी जानकारी सादे रूप में देखें"
+ },
+ "lang.other": {
+  "en": "हिन्दी",
+  "hi": "English"
+ },
+ "lang.label": {
+  "en": "इस पेज को हिन्दी में पढ़ें",
+  "hi": "Read this page in English"
+ },
+ "concept": {
+  "en": "Concept website. Kachnar School is not a real school. Fees, names and numbers are samples.",
+  "hi": "कॉन्सेप्ट वेबसाइट। कचनार स्कूल असली स्कूल नहीं है। फीस, नाम और आँकड़े नमूने हैं।"
+ },
+ "made": {
+  "en": "Designed and built by",
+  "hi": "डिज़ाइन और निर्माण:"
+ },
+ "mpd": {
+  "en": "CBSE Mandatory Public Disclosure",
+  "hi": "सीबीएसई अनिवार्य सार्वजनिक सूचना"
+ },
+ "plain": {
+  "en": "Everything in plain text",
+  "hi": "सब कुछ सादे रूप में"
+ },
+ "fees": {
+  "en": "Fees",
+  "hi": "फीस"
+ },
+ "adm": {
+  "en": "Admissions",
+  "hi": "प्रवेश"
+ },
+ "visit": {
+  "en": "Book a visit",
+  "hi": "स्कूल देखने आएँ"
+ },
+ "office": {
+  "en": "School office: enquiry board",
+  "hi": "स्कूल कार्यालय: पूछताछ बोर्ड"
+ },
+ "day": {
+  "en": "The school day",
+  "hi": "स्कूल का दिन"
+ },
+ "table": {
+  "en": "Timetable",
+  "hi": "समय-सारणी"
+ },
+ "table.open": {
+  "en": "Open the timetable",
+  "hi": "समय-सारणी खोलें"
+ },
+ "close": {
+  "en": "Close",
+  "hi": "बंद करें"
+ },
+ "back": {
+  "en": "Back",
+  "hi": "पीछे"
+ },
+ "ring": {
+  "en": "Next",
+  "hi": "आगे"
+ },
+ "ring.first": {
+  "en": "Ring the bell",
+  "hi": "घंटी बजाइए"
+ },
+ "again": {
+  "en": "Start the day again",
+  "hi": "दिन फिर से शुरू करें"
+ },
+ "s0": {
+  "en": "Before the bell",
+  "hi": "घंटी से पहले"
+ },
+ "s0.t": {
+  "en": "7:45",
+  "hi": "7:45"
+ },
+ "s1": {
+  "en": "The wall by the door",
+  "hi": "दरवाज़े के पास की दीवार"
+ },
+ "s1.t": {
+  "en": "7:50",
+  "hi": "7:50"
+ },
+ "s2": {
+  "en": "Assembly",
+  "hi": "प्रार्थना सभा"
+ },
+ "s2.t": {
+  "en": "8:00",
+  "hi": "8:00"
+ },
+ "s3": {
+  "en": "Classroom",
+  "hi": "कक्षा"
+ },
+ "s3.t": {
+  "en": "8:30",
+  "hi": "8:30"
+ },
+ "s4": {
+  "en": "Workshop",
+  "hi": "करके सीखो"
+ },
+ "s4.t": {
+  "en": "10:00",
+  "hi": "10:00"
+ },
+ "s5": {
+  "en": "Lunch",
+  "hi": "टिफिन"
+ },
+ "s5.t": {
+  "en": "11:20",
+  "hi": "11:20"
+ },
+ "s6": {
+  "en": "Last bell",
+  "hi": "आखिरी घंटी"
+ },
+ "s6.t": {
+  "en": "1:40",
+  "hi": "1:40"
+ },
+ "s7": {
+  "en": "The school bag",
+  "hi": "स्कूल बैग"
+ },
+ "s7.t": {
+  "en": "2:15",
+  "hi": "2:15"
+ },
+ "s0.kid": {
+  "en": "This is my school.",
+  "hi": "ये मेरा स्कूल है।"
+ },
+ "s0.fact": {
+  "en": "A CBSE day school in Raipur, Nursery to Class 12. Admissions for 2027-28 are open.",
+  "hi": "रायपुर का सीबीएसई डे स्कूल, नर्सरी से कक्षा 12 तक। 2027-28 के प्रवेश खुले हैं।"
+ },
+ "s1.kid": {
+  "en": "I grew three fingers this year!",
+  "hi": "इस साल मैं तीन उँगली बढ़ गया!"
+ },
+ "s1.fact": {
+  "en": "Tap your child's class. The rest of the day changes to match.",
+  "hi": "अपने बच्चे की कक्षा छुएँ। आगे का पूरा दिन उसी के हिसाब से बदलेगा।"
+ },
+ "s1.done": {
+  "en": "{class}. Usually {age} years old. {size} children in a section, {sections} sections.",
+  "hi": "{class}। उम्र लगभग {age} साल। एक सेक्शन में {size} बच्चे, {sections} सेक्शन।"
+ },
+ "s1.pick": {
+  "en": "Choose a class",
+  "hi": "कक्षा चुनें"
+ },
+ "s1.door": {
+  "en": "Come in",
+  "hi": "अंदर आइए"
+ },
+ "s2.kid": {
+  "en": "We sing. Then someone tells the news.",
+  "hi": "हम गाते हैं। फिर कोई समाचार सुनाता है।"
+ },
+ "s2.fact": {
+  "en": "Gates open 15 minutes before the first bell.",
+  "hi": "पहली घंटी से 15 मिनट पहले गेट खुलता है।"
+ },
+ "s2.good": {
+  "en": "Good morning!",
+  "hi": "सुप्रभात!"
+ },
+ "s2.summer": {
+  "en": "Summer",
+  "hi": "गर्मी"
+ },
+ "s2.winter": {
+  "en": "Winter",
+  "hi": "सर्दी"
+ },
+ "s2.which": {
+  "en": "Timings for",
+  "hi": "समय किस मौसम का"
+ },
+ "s2.b0": {
+  "en": "first bell",
+  "hi": "पहली घंटी"
+ },
+ "s2.b1": {
+  "en": "last bell",
+  "hi": "आखिरी घंटी"
+ },
+ "s2.b2": {
+  "en": "children",
+  "hi": "बच्चे"
+ },
+ "s3.kid": {
+  "en": "This is what I see from my seat.",
+  "hi": "मेरी जगह से ऐसा दिखता है।"
+ },
+ "s3.fact": {
+  "en": "Tap something on the desk. The board answers.",
+  "hi": "मेज़ पर रखी चीज़ छुएँ। जवाब बोर्ड पर मिलेगा।"
+ },
+ "s3.i0": {
+  "en": "Books",
+  "hi": "किताबें"
+ },
+ "s3.i1": {
+  "en": "Register",
+  "hi": "रजिस्टर"
+ },
+ "s3.i2": {
+  "en": "Chalk box",
+  "hi": "चॉक का डिब्बा"
+ },
+ "s3.h0": {
+  "en": "What we study in {class}",
+  "hi": "{class} में हम क्या पढ़ते हैं"
+ },
+ "s3.h1": {
+  "en": "How many of us",
+  "hi": "हम कितने हैं"
+ },
+ "s3.h2": {
+  "en": "Who teaches us",
+  "hi": "हमें कौन पढ़ाता है"
+ },
+ "s3.a": {
+  "en": "Hindi, English, numbers|Stories, songs, drawing|Play for two hours a day",
+  "hi": "हिन्दी, अंग्रेज़ी, गिनती|कहानी, गीत, चित्र|हर दिन दो घंटे खेल"
+ },
+ "s3.b": {
+  "en": "Hindi, English, Maths|Science, Social Science|Sanskrit, Computers, Art",
+  "hi": "हिन्दी, अंग्रेज़ी, गणित|विज्ञान, सामाजिक विज्ञान|संस्कृत, कंप्यूटर, कला"
+ },
+ "s3.c": {
+  "en": "English, Hindi, Maths|Science or Commerce or Arts|One skill subject",
+  "hi": "अंग्रेज़ी, हिन्दी, गणित|विज्ञान, वाणिज्य या कला|एक कौशल विषय"
+ },
+ "s3.size": {
+  "en": "{size} children in a section|{sections} sections|1 teacher for every 24 children",
+  "hi": "एक सेक्शन में {size} बच्चे|{sections} सेक्शन|हर 24 बच्चों पर 1 शिक्षक"
+ },
+ "s3.who.a": {
+  "en": "Nursery-trained teachers|One helper in every room|B.Ed. or D.El.Ed.",
+  "hi": "प्रशिक्षित नर्सरी शिक्षक|हर कमरे में एक सहायक|बी.एड. या डी.एल.एड."
+ },
+ "s3.who.b": {
+  "en": "A teacher for each subject|Graduates with B.Ed.|9 years' teaching on average",
+  "hi": "हर विषय का अलग शिक्षक|स्नातक और बी.एड.|औसतन 9 साल का अनुभव"
+ },
+ "s3.who.c": {
+  "en": "Postgraduates in their subject|All with B.Ed.|Doubt hour after school",
+  "hi": "अपने विषय में स्नातकोत्तर|सभी बी.एड.|छुट्टी के बाद सवाल का घंटा"
+ },
+ "s4.a": {
+  "en": "Toy corner",
+  "hi": "खिलौना कोना"
+ },
+ "s4.b": {
+  "en": "Library",
+  "hi": "पुस्तकालय"
+ },
+ "s4.c": {
+  "en": "Science room",
+  "hi": "विज्ञान कक्ष"
+ },
+ "s4.a.kid": {
+  "en": "Don't let it fall!",
+  "hi": "गिरने मत देना!"
+ },
+ "s4.a.fact": {
+  "en": "Put the blocks on, one by one.",
+  "hi": "एक-एक करके गुटके रखिए।"
+ },
+ "s4.a.do": {
+  "en": "Put on a block",
+  "hi": "एक गुटका रखें"
+ },
+ "s4.a.done": {
+  "en": "Five up! Nursery to Class 2 learn by hand for two hours every day.",
+  "hi": "पाँचों लग गए! नर्सरी से कक्षा 2 तक हर दिन दो घंटे हाथ से सीखते हैं।"
+ },
+ "s4.a.again": {
+  "en": "Knock it down",
+  "hi": "गिरा दें"
+ },
+ "s4.b.kid": {
+  "en": "Shh. I'm looking for the one about space.",
+  "hi": "शश्श। मैं अंतरिक्ष वाली ढूँढ रही हूँ।"
+ },
+ "s4.b.fact": {
+  "en": "Five books stick out. Pull one.",
+  "hi": "पाँच किताबें बाहर निकली हैं। एक खींचिए।"
+ },
+ "s4.b.hold": {
+  "en": "14,000 books, two library periods a week",
+  "hi": "14,000 किताबें, हफ़्ते में दो पुस्तकालय पीरियड"
+ },
+ "s4.b.k0": {
+  "en": "Space: Class 5 runs the telescope night.",
+  "hi": "अंतरिक्ष: दूरबीन वाली रात कक्षा 5 संभालती है।"
+ },
+ "s4.b.n0": {
+  "en": "Space",
+  "hi": "अंतरिक्ष"
+ },
+ "s4.b.k1": {
+  "en": "Stories: 60 in Chhattisgarhi, told by grandparents.",
+  "hi": "कहानियाँ: 60 छत्तीसगढ़ी में, दादा-दादी की ज़ुबानी।"
+ },
+ "s4.b.n1": {
+  "en": "Stories",
+  "hi": "कहानियाँ"
+ },
+ "s4.b.k2": {
+  "en": "How things work: goes with the tinkering room.",
+  "hi": "चीज़ें कैसे चलती हैं: साथ में टिंकरिंग कक्ष।"
+ },
+ "s4.b.n2": {
+  "en": "How things work",
+  "hi": "चीज़ें कैसे चलती हैं"
+ },
+ "s4.b.k3": {
+  "en": "Sport: football, kho-kho, athletics, chess.",
+  "hi": "खेल: फुटबॉल, खो-खो, एथलेटिक्स, शतरंज।"
+ },
+ "s4.b.n3": {
+  "en": "Sport",
+  "hi": "खेल"
+ },
+ "s4.b.k4": {
+  "en": "Paper craft: this whole school was cut from it.",
+  "hi": "काग़ज़ की कला: यह पूरा स्कूल इसी से बना है।"
+ },
+ "s4.b.n4": {
+  "en": "Paper craft",
+  "hi": "काग़ज़ की कला"
+ },
+ "s4.c.kid": {
+  "en": "Two at a time. Goggles on.",
+  "hi": "एक बार में दो। चश्मा पहनो।"
+ },
+ "s4.c.fact": {
+  "en": "Tap two colours to pour them into the flask.",
+  "hi": "दो रंग छुएँ, वे फ्लास्क में मिल जाएँगे।"
+ },
+ "s4.c.j0": {
+  "en": "Red",
+  "hi": "लाल"
+ },
+ "s4.c.j1": {
+  "en": "Yellow",
+  "hi": "पीला"
+ },
+ "s4.c.j2": {
+  "en": "Blue",
+  "hi": "नीला"
+ },
+ "s4.c.board": {
+  "en": "What will it make?",
+  "hi": "क्या बनेगा?"
+ },
+ "s4.c.one": {
+  "en": "{a} and...",
+  "hi": "{a} और..."
+ },
+ "s4.c.01": {
+  "en": "Orange!",
+  "hi": "नारंगी!"
+ },
+ "s4.c.12": {
+  "en": "Green!",
+  "hi": "हरा!"
+ },
+ "s4.c.02": {
+  "en": "Brown. Science says try again.",
+  "hi": "भूरा। विज्ञान कहता है, फिर कोशिश करो।"
+ },
+ "s4.c.hold": {
+  "en": "Four labs. Two practical periods a week from Class 8.",
+  "hi": "चार प्रयोगशालाएँ। कक्षा 8 से हफ़्ते में दो प्रायोगिक पीरियड।"
+ },
+ "s5.kid": {
+  "en": "Swap you a paratha?",
+  "hi": "पराठा बदलोगे?"
+ },
+ "s5.fact": {
+  "en": "Open the tiffin, or turn the school diary.",
+  "hi": "टिफिन खोलिए, या स्कूल डायरी पलटिए।"
+ },
+ "s5.tiffin": {
+  "en": "Open the tiffin",
+  "hi": "टिफिन खोलें"
+ },
+ "s5.shut": {
+  "en": "Close the tiffin",
+  "hi": "टिफिन बंद करें"
+ },
+ "s5.menu": {
+  "en": "No chips, no cola. Water is filtered and tested every month.",
+  "hi": "चिप्स नहीं, कोला नहीं। पानी फ़िल्टर होता है और हर महीने जाँचा जाता है।"
+ },
+ "s5.next": {
+  "en": "Turn the page",
+  "hi": "पन्ना पलटें"
+ },
+ "s5.parent": {
+  "en": "Parent",
+  "hi": "अभिभावक"
+ },
+ "s5.school": {
+  "en": "School",
+  "hi": "स्कूल"
+ },
+ "s5.q0": {
+  "en": "Aarav forgets to eat. Does anyone notice?",
+  "hi": "आरव खाना भूल जाता है। कोई ध्यान देता है?"
+ },
+ "s5.a0": {
+  "en": "Yes. The class teacher sits with them. If half comes back, we write it here.",
+  "hi": "हाँ। कक्षा शिक्षक साथ बैठते हैं। आधा बचे तो हम यहीं लिख देते हैं।"
+ },
+ "s5.q1": {
+  "en": "Who can take my child home?",
+  "hi": "मेरे बच्चे को घर कौन ले जा सकता है?"
+ },
+ "s5.a1": {
+  "en": "Only people whose photo is on the pick-up card. We call you for anyone else.",
+  "hi": "सिर्फ़ वे, जिनकी फ़ोटो पिक-अप कार्ड पर है। कोई और आए तो हम आपको फ़ोन करते हैं।"
+ },
+ "s5.q2": {
+  "en": "How much homework is normal?",
+  "hi": "होमवर्क कितना होता है?"
+ },
+ "s5.a2": {
+  "en": "None up to Class 2. Then 30 minutes. An hour from Class 9.",
+  "hi": "कक्षा 2 तक बिल्कुल नहीं। फिर 30 मिनट। कक्षा 9 से एक घंटा।"
+ },
+ "s5.q3": {
+  "en": "She was unwell at school last week.",
+  "hi": "पिछले हफ़्ते स्कूल में उसकी तबीयत बिगड़ी थी।"
+ },
+ "s5.a3": {
+  "en": "The nurse rang you in ten minutes. That is the rule, every time.",
+  "hi": "नर्स ने दस मिनट में फ़ोन किया था। हर बार यही नियम है।"
+ },
+ "s5.q4": {
+  "en": "Can I talk to the teacher?",
+  "hi": "क्या मैं शिक्षक से मिल सकता हूँ?"
+ },
+ "s5.a4": {
+  "en": "Every second Saturday, 9 to 12. Or write here, we answer the next day.",
+  "hi": "हर दूसरे शनिवार, 9 से 12। या यहाँ लिखें, अगले दिन जवाब मिलेगा।"
+ },
+ "s6.kid": {
+  "en": "Mine is the yellow one!",
+  "hi": "मेरी वाली पीली है!"
+ },
+ "s6.fact": {
+  "en": "Where do you live? Your bus will come.",
+  "hi": "आप कहाँ रहते हैं? आपकी बस आ जाएगी।"
+ },
+ "s6.label": {
+  "en": "Your area in Raipur",
+  "hi": "रायपुर में आपका इलाका"
+ },
+ "s6.go": {
+  "en": "Call the bus",
+  "hi": "बस बुलाएँ"
+ },
+ "s6.none": {
+  "en": "No bus there yet. Try a nearby area, or ask us.",
+  "hi": "वहाँ अभी बस नहीं जाती। पास का इलाका लिखें, या हमसे पूछें।"
+ },
+ "s6.route": {
+  "en": "Route {no}",
+  "hi": "रूट {no}"
+ },
+ "s6.pick": {
+  "en": "Pick-up {time}",
+  "hi": "सुबह {time} बजे"
+ },
+ "s6.drop": {
+  "en": "Home by {time}",
+  "hi": "घर वापसी {time} बजे"
+ },
+ "s6.sign": {
+  "en": "School bus",
+  "hi": "स्कूल बस"
+ },
+ "s6.woman": {
+  "en": "A woman attendant rides on every bus.",
+  "hi": "हर बस में एक महिला सहायक साथ चलती है।"
+ },
+ "s7.kid": {
+  "en": "Ma, don't forget my papers.",
+  "hi": "माँ, मेरे काग़ज़ मत भूलना।"
+ },
+ "s7.fact": {
+  "en": "Three papers are in the bag. Take one out.",
+  "hi": "बैग में तीन काग़ज़ हैं। एक निकालिए।"
+ },
+ "s7.p0": {
+  "en": "Fees",
+  "hi": "फीस"
+ },
+ "s7.p1": {
+  "en": "Papers needed",
+  "hi": "ज़रूरी काग़ज़"
+ },
+ "s7.p2": {
+  "en": "Visit us",
+  "hi": "स्कूल देखें"
+ },
+ "s7.tag": {
+  "en": "My name",
+  "hi": "मेरा नाम"
+ },
+ "s7.packed": {
+  "en": "Packed. See you soon!",
+  "hi": "बैग तैयार। जल्दी मिलते हैं!"
+ },
+ "s7.where": {
+  "en": "Kachnar School, VIP Road, Raipur 492001 (sample address)",
+  "hi": "कचनार स्कूल, वीआईपी रोड, रायपुर 492001 (नमूना पता)"
+ },
+ "s7.map": {
+  "en": "Map of Raipur",
+  "hi": "रायपुर का नक्शा"
+ },
+ "f.h": {
+  "en": "What a year costs",
+  "hi": "पूरे साल का खर्च"
+ },
+ "f.intro": {
+  "en": "Pick a class. This is the whole amount for one year, with nothing left for later.",
+  "hi": "कक्षा चुनिए। यह पूरे साल की पूरी रकम है, बाद के लिए कुछ नहीं छोड़ा।"
+ },
+ "f.tuition": {
+  "en": "Tuition, 12 months",
+  "hi": "शिक्षण शुल्क, 12 महीने"
+ },
+ "f.annual": {
+  "en": "Annual charge: labs, library, sport",
+  "hi": "वार्षिक शुल्क: लैब, पुस्तकालय, खेल"
+ },
+ "f.books": {
+  "en": "Books and notebooks",
+  "hi": "किताबें और कॉपियाँ"
+ },
+ "f.uniform": {
+  "en": "Uniform, two sets",
+  "hi": "यूनिफ़ॉर्म, दो जोड़ी"
+ },
+ "f.lab": {
+  "en": "Practical work",
+  "hi": "प्रायोगिक कार्य"
+ },
+ "f.bus": {
+  "en": "School bus",
+  "hi": "स्कूल बस"
+ },
+ "f.admission": {
+  "en": "Admission, once only",
+  "hi": "प्रवेश शुल्क, सिर्फ़ एक बार"
+ },
+ "f.total": {
+  "en": "For the whole year",
+  "hi": "पूरे साल का"
+ },
+ "f.month": {
+  "en": "About {sum} a month",
+  "hi": "लगभग {sum} हर महीने"
+ },
+ "f.withbus": {
+  "en": "Add the school bus",
+  "hi": "स्कूल बस जोड़ें"
+ },
+ "f.fresh": {
+  "en": "First year at Kachnar",
+  "hi": "कचनार में पहला साल"
+ },
+ "f.class": {
+  "en": "Class",
+  "hi": "कक्षा"
+ },
+ "f.note": {
+  "en": "Pay in four parts: April, July, October and January. A second child pays 10% less tuition. Sample fees.",
+  "hi": "चार किस्तों में दें: अप्रैल, जुलाई, अक्टूबर और जनवरी। दूसरे बच्चे के शिक्षण शुल्क में 10% छूट। नमूना फीस।"
+ },
+ "f.all": {
+  "en": "Every class, side by side",
+  "hi": "हर कक्षा, साथ-साथ"
+ },
+ "f.col.first": {
+  "en": "First year",
+  "hi": "पहला साल"
+ },
+ "f.col.next": {
+  "en": "Every year after",
+  "hi": "उसके बाद हर साल"
+ },
+ "f.rte": {
+  "en": "RTE seats",
+  "hi": "आरटीई सीटें"
+ },
+ "f.rte.t": {
+  "en": "A quarter of Nursery seats are free under the Right to Education Act. Apply on the state portal; our office helps with the form.",
+  "hi": "शिक्षा का अधिकार कानून के तहत नर्सरी की एक चौथाई सीटें मुफ़्त हैं। आवेदन राज्य पोर्टल पर होता है; फ़ॉर्म में हमारा कार्यालय मदद करता है।"
+ },
+ "f.see": {
+  "en": "See every class",
+  "hi": "हर कक्षा देखें"
+ },
+ "a.h": {
+  "en": "How a child joins",
+  "hi": "बच्चा कैसे जुड़ता है"
+ },
+ "a.intro": {
+  "en": "Five steps, about two weeks. No test before Class 1.",
+  "hi": "पाँच कदम, लगभग दो हफ़्ते। कक्षा 1 से पहले कोई परीक्षा नहीं।"
+ },
+ "a.s0": {
+  "en": "Ask or visit",
+  "hi": "पूछिए या आइए"
+ },
+ "a.s0.t": {
+  "en": "See a normal working day, not a show.",
+  "hi": "एक आम दिन देखिए, कोई दिखावा नहीं।"
+ },
+ "a.s1": {
+  "en": "Fill the form",
+  "hi": "फ़ॉर्म भरिए"
+ },
+ "a.s1.t": {
+  "en": "On paper or online. It costs ₹300.",
+  "hi": "काग़ज़ पर या ऑनलाइन। शुल्क ₹300।"
+ },
+ "a.s2": {
+  "en": "Meet us",
+  "hi": "मिलिए"
+ },
+ "a.s2.t": {
+  "en": "We talk with you and your child for 20 minutes. From Class 1 there is a short written task.",
+  "hi": "20 मिनट आपसे और बच्चे से बात। कक्षा 1 से एक छोटा लिखित काम।"
+ },
+ "a.s3": {
+  "en": "Hear back",
+  "hi": "जवाब पाइए"
+ },
+ "a.s3.t": {
+  "en": "A yes or a no in three working days, by phone.",
+  "hi": "तीन कार्य दिवसों में, फ़ोन पर हाँ या ना।"
+ },
+ "a.s4": {
+  "en": "Bring the papers",
+  "hi": "काग़ज़ लाइए"
+ },
+ "a.s4.t": {
+  "en": "Pay the first part and choose a bus stop.",
+  "hi": "पहली किस्त दीजिए और बस स्टॉप चुनिए।"
+ },
+ "a.papers": {
+  "en": "Papers to bring",
+  "hi": "साथ लाने के काग़ज़"
+ },
+ "a.p0": {
+  "en": "Birth certificate",
+  "hi": "जन्म प्रमाण पत्र"
+ },
+ "a.p1": {
+  "en": "Four photos of the child",
+  "hi": "बच्चे की चार फ़ोटो"
+ },
+ "a.p2": {
+  "en": "Address proof",
+  "hi": "पते का प्रमाण"
+ },
+ "a.p3": {
+  "en": "Last report card, from Class 1",
+  "hi": "पिछला रिपोर्ट कार्ड, कक्षा 1 से"
+ },
+ "a.p4": {
+  "en": "Transfer certificate, from Class 2",
+  "hi": "स्थानांतरण प्रमाण पत्र, कक्षा 2 से"
+ },
+ "a.p5": {
+  "en": "Vaccination card",
+  "hi": "टीकाकरण कार्ड"
+ },
+ "a.tick": {
+  "en": "Tick what you have. This list stays in this browser.",
+  "hi": "जो है उस पर निशान लगाइए। सूची इसी ब्राउज़र में रहेगी।"
+ },
+ "a.dates": {
+  "en": "Dates for 2027-28",
+  "hi": "2027-28 की तारीख़ें"
+ },
+ "a.d0": {
+  "en": "Forms open",
+  "hi": "फ़ॉर्म शुरू"
+ },
+ "a.d0.t": {
+  "en": "1 December 2026",
+  "hi": "1 दिसंबर 2026"
+ },
+ "a.d1": {
+  "en": "Nursery forms close",
+  "hi": "नर्सरी फ़ॉर्म की आखिरी तारीख़"
+ },
+ "a.d1.t": {
+  "en": "31 January 2027",
+  "hi": "31 जनवरी 2027"
+ },
+ "a.d2": {
+  "en": "Class 1 to 9: while seats last",
+  "hi": "कक्षा 1 से 9: सीटें रहने तक"
+ },
+ "a.d2.t": {
+  "en": "31 March 2027",
+  "hi": "31 मार्च 2027"
+ },
+ "a.d3": {
+  "en": "First day of school",
+  "hi": "स्कूल का पहला दिन"
+ },
+ "a.d3.t": {
+  "en": "5 April 2027",
+  "hi": "5 अप्रैल 2027"
+ },
+ "a.age": {
+  "en": "Age on 31 March 2027",
+  "hi": "31 मार्च 2027 को उम्र"
+ },
+ "a.age.t": {
+  "en": "Nursery 3 years, LKG 4, UKG 5, Class 1 6 years.",
+  "hi": "नर्सरी 3 साल, एलकेजी 4, यूकेजी 5, कक्षा 1 में 6 साल।"
+ },
+ "t.h": {
+  "en": "Talk to the school",
+  "hi": "स्कूल से बात करें"
+ },
+ "t.short": {
+  "en": "Ask us",
+  "hi": "पूछिए"
+ },
+ "t.call": {
+  "en": "Call",
+  "hi": "फ़ोन"
+ },
+ "t.call.t": {
+  "en": "Monday to Saturday, 8 to 3",
+  "hi": "सोमवार से शनिवार, 8 से 3"
+ },
+ "t.closed": {
+  "en": "The office is closed now. Leave your number and we ring you.",
+  "hi": "कार्यालय अभी बंद है। नंबर छोड़ दीजिए, हम फ़ोन करेंगे।"
+ },
+ "t.wa": {
+  "en": "WhatsApp",
+  "hi": "व्हाट्सऐप"
+ },
+ "t.wa.t": {
+  "en": "The message is already written",
+  "hi": "संदेश पहले से लिखा है"
+ },
+ "t.ask": {
+  "en": "Ask",
+  "hi": "पूछिए"
+ },
+ "t.ask.t": {
+  "en": "Five short questions",
+  "hi": "पाँच छोटे सवाल"
+ },
+ "t.visit": {
+  "en": "Visit",
+  "hi": "देखने आएँ"
+ },
+ "t.visit.t": {
+  "en": "Pick a day",
+  "hi": "दिन चुनिए"
+ },
+ "q.cls": {
+  "en": "Which class?",
+  "hi": "कौन-सी कक्षा?"
+ },
+ "q.area": {
+  "en": "Where do you live?",
+  "hi": "आप कहाँ रहते हैं?"
+ },
+ "q.want": {
+  "en": "What do you want to know?",
+  "hi": "आप क्या जानना चाहते हैं?"
+ },
+ "q.who": {
+  "en": "Who should we ring?",
+  "hi": "हम किसे फ़ोन करें?"
+ },
+ "q.when": {
+  "en": "When is a good time?",
+  "hi": "कौन-सा समय ठीक है?"
+ },
+ "q.day": {
+  "en": "Which day will you come?",
+  "hi": "किस दिन आएँगे?"
+ },
+ "want.visit": {
+  "en": "A visit",
+  "hi": "स्कूल देखना"
+ },
+ "want.fees": {
+  "en": "Fees",
+  "hi": "फीस"
+ },
+ "want.dates": {
+  "en": "Admission dates",
+  "hi": "प्रवेश की तारीख़ें"
+ },
+ "want.bus": {
+  "en": "School bus",
+  "hi": "स्कूल बस"
+ },
+ "want.other": {
+  "en": "Something else",
+  "hi": "कुछ और"
+ },
+ "when.morning": {
+  "en": "Morning",
+  "hi": "सुबह"
+ },
+ "when.afternoon": {
+  "en": "Afternoon",
+  "hi": "दोपहर"
+ },
+ "when.evening": {
+  "en": "Evening",
+  "hi": "शाम"
+ },
+ "q.name": {
+  "en": "Your name",
+  "hi": "आपका नाम"
+ },
+ "q.phone": {
+  "en": "Mobile number",
+  "hi": "मोबाइल नंबर"
+ },
+ "q.lang": {
+  "en": "We should speak in",
+  "hi": "हम किस भाषा में बात करें"
+ },
+ "q.en": {
+  "en": "English",
+  "hi": "अंग्रेज़ी"
+ },
+ "q.hi": {
+  "en": "Hindi",
+  "hi": "हिन्दी"
+ },
+ "q.next": {
+  "en": "Next",
+  "hi": "आगे"
+ },
+ "q.send": {
+  "en": "Send to the office",
+  "hi": "कार्यालय को भेजें"
+ },
+ "q.step": {
+  "en": "{n} of {of}",
+  "hi": "{of} में से {n}"
+ },
+ "e.name": {
+  "en": "Write your name.",
+  "hi": "अपना नाम लिखिए।"
+ },
+ "e.phone": {
+  "en": "Write a 10-digit mobile number.",
+  "hi": "10 अंकों का मोबाइल नंबर लिखिए।"
+ },
+ "e.day": {
+  "en": "Choose a day from tomorrow on. Sunday is closed.",
+  "hi": "कल या उसके बाद का दिन चुनिए। रविवार बंद है।"
+ },
+ "e.pick": {
+  "en": "Choose one.",
+  "hi": "एक चुनिए।"
+ },
+ "ok.h": {
+  "en": "The office has your slip",
+  "hi": "आपकी पर्ची कार्यालय पहुँच गई"
+ },
+ "ok.ref": {
+  "en": "Your number",
+  "hi": "आपका नंबर"
+ },
+ "ok.t": {
+  "en": "We ring {phone} in the {when}, within one working day.",
+  "hi": "हम एक कार्य दिवस के अंदर {when} में {phone} पर फ़ोन करेंगे।"
+ },
+ "ok.demo": {
+  "en": "This is a concept site. The slip stays in this browser and nobody rings.",
+  "hi": "यह कॉन्सेप्ट साइट है। पर्ची इसी ब्राउज़र में रहती है और कोई फ़ोन नहीं करता।"
+ },
+ "ok.save": {
+  "en": "Save the slip",
+  "hi": "पर्ची सहेजें"
+ },
+ "ok.board": {
+  "en": "See it on the office board",
+  "hi": "कार्यालय के बोर्ड पर देखें"
+ },
+ "wa.hello": {
+  "en": "Namaste, I am asking about admission at Kachnar School.",
+  "hi": "नमस्ते, मैं कचनार स्कूल में प्रवेश के बारे में पूछ रहा/रही हूँ।"
+ },
+ "wa.class": {
+  "en": "Class",
+  "hi": "कक्षा"
+ },
+ "wa.area": {
+  "en": "Area",
+  "hi": "इलाका"
+ },
+ "wa.want": {
+  "en": "I want to know about",
+  "hi": "जानना है"
+ },
+ "v.h": {
+  "en": "Come on a normal day",
+  "hi": "किसी आम दिन आइए"
+ },
+ "v.intro": {
+  "en": "You sit in on a class, eat what the children eat, and ask anything. It takes about an hour.",
+  "hi": "आप कक्षा में बैठेंगे, वही खाएँगे जो बच्चे खाते हैं, और कुछ भी पूछ सकते हैं। लगभग एक घंटा लगता है।"
+ },
+ "d.h": {
+  "en": "Mandatory Public Disclosure",
+  "hi": "अनिवार्य सार्वजनिक सूचना"
+ },
+ "d.intro": {
+  "en": "The CBSE format, Appendix IX. Every entry here is a sample, because this school does not exist.",
+  "hi": "सीबीएसई का प्रारूप, परिशिष्ट IX। यहाँ हर जानकारी नमूना है, क्योंकि यह स्कूल असली नहीं है।"
+ },
+ "d.sample": {
+  "en": "Sample",
+  "hi": "नमूना"
+ },
+ "d.file": {
+  "en": "A real school's signed document opens here",
+  "hi": "असली स्कूल का हस्ताक्षरित दस्तावेज़ यहाँ खुलेगा"
+ },
+ "d.g0": {
+  "en": "A. General information",
+  "hi": "क. सामान्य जानकारी"
+ },
+ "d.0.0": {
+  "en": "Name of the school",
+  "hi": "स्कूल का नाम"
+ },
+ "d.0.0.v": {
+  "en": "Kachnar School",
+  "hi": "कचनार स्कूल"
+ },
+ "d.0.1": {
+  "en": "Affiliation number",
+  "hi": "संबद्धता संख्या"
+ },
+ "d.0.1.v": {
+  "en": "Not applicable: concept",
+  "hi": "लागू नहीं: कॉन्सेप्ट"
+ },
+ "d.0.2": {
+  "en": "School code",
+  "hi": "स्कूल कोड"
+ },
+ "d.0.2.v": {
+  "en": "Not applicable: concept",
+  "hi": "लागू नहीं: कॉन्सेप्ट"
+ },
+ "d.0.3": {
+  "en": "Address with PIN",
+  "hi": "पिन सहित पता"
+ },
+ "d.0.3.v": {
+  "en": "VIP Road, Raipur 492001",
+  "hi": "वीआईपी रोड, रायपुर 492001"
+ },
+ "d.0.4": {
+  "en": "Principal and qualification",
+  "hi": "प्रधानाचार्य और योग्यता"
+ },
+ "d.0.4.v": {
+  "en": "Sample name, M.Sc., B.Ed.",
+  "hi": "नमूना नाम, एम.एससी., बी.एड."
+ },
+ "d.0.5": {
+  "en": "Email",
+  "hi": "ईमेल"
+ },
+ "d.0.5.v": {
+  "en": "office@kachnar.example",
+  "hi": "office@kachnar.example"
+ },
+ "d.0.6": {
+  "en": "Phone",
+  "hi": "फ़ोन"
+ },
+ "d.0.6.v": {
+  "en": "0771 000 0000",
+  "hi": "0771 000 0000"
+ },
+ "d.g1": {
+  "en": "B. Documents",
+  "hi": "ख. दस्तावेज़"
+ },
+ "d.1.0": {
+  "en": "Affiliation letter and latest extension",
+  "hi": "संबद्धता पत्र और नवीनतम विस्तार"
+ },
+ "d.1.0.v": {
+  "en": "",
+  "hi": ""
+ },
+ "d.1.1": {
+  "en": "Society or trust registration",
+  "hi": "सोसायटी या ट्रस्ट पंजीकरण"
+ },
+ "d.1.1.v": {
+  "en": "",
+  "hi": ""
+ },
+ "d.1.2": {
+  "en": "No objection certificate from the state",
+  "hi": "राज्य का अनापत्ति प्रमाण पत्र"
+ },
+ "d.1.2.v": {
+  "en": "",
+  "hi": ""
+ },
+ "d.1.3": {
+  "en": "Recognition under the RTE Act",
+  "hi": "आरटीई अधिनियम के तहत मान्यता"
+ },
+ "d.1.3.v": {
+  "en": "",
+  "hi": ""
+ },
+ "d.1.4": {
+  "en": "Building safety certificate",
+  "hi": "भवन सुरक्षा प्रमाण पत्र"
+ },
+ "d.1.4.v": {
+  "en": "",
+  "hi": ""
+ },
+ "d.1.5": {
+  "en": "Fire safety certificate",
+  "hi": "अग्नि सुरक्षा प्रमाण पत्र"
+ },
+ "d.1.5.v": {
+  "en": "",
+  "hi": ""
+ },
+ "d.1.6": {
+  "en": "DEO certificate or self-certification",
+  "hi": "डीईओ प्रमाण पत्र या स्व-प्रमाणन"
+ },
+ "d.1.6.v": {
+  "en": "",
+  "hi": ""
+ },
+ "d.1.7": {
+  "en": "Water, health and sanitation certificates",
+  "hi": "पानी, स्वास्थ्य और स्वच्छता प्रमाण पत्र"
+ },
+ "d.1.7.v": {
+  "en": "",
+  "hi": ""
+ },
+ "d.g2": {
+  "en": "C. Results and academics",
+  "hi": "ग. परिणाम और पढ़ाई"
+ },
+ "d.2.0": {
+  "en": "Fee structure",
+  "hi": "फीस विवरण"
+ },
+ "d.2.0.v": {
+  "en": "See the fees page",
+  "hi": "फीस पेज देखें"
+ },
+ "d.2.1": {
+  "en": "Annual academic calendar",
+  "hi": "वार्षिक कैलेंडर"
+ },
+ "d.2.1.v": {
+  "en": "",
+  "hi": ""
+ },
+ "d.2.2": {
+  "en": "School management committee",
+  "hi": "स्कूल प्रबंधन समिति"
+ },
+ "d.2.2.v": {
+  "en": "",
+  "hi": ""
+ },
+ "d.2.3": {
+  "en": "Parent teacher association",
+  "hi": "अभिभावक शिक्षक संघ"
+ },
+ "d.2.3.v": {
+  "en": "",
+  "hi": ""
+ },
+ "d.2.4": {
+  "en": "Class 10 results, last three years",
+  "hi": "कक्षा 10 परिणाम, पिछले तीन साल"
+ },
+ "d.2.4.v": {
+  "en": "118 of 118, 121 of 122, 126 of 126 passed",
+  "hi": "118 में 118, 122 में 121, 126 में 126 पास"
+ },
+ "d.2.5": {
+  "en": "Class 12 results, last three years",
+  "hi": "कक्षा 12 परिणाम, पिछले तीन साल"
+ },
+ "d.2.5.v": {
+  "en": "96 of 97, 104 of 104, 109 of 110 passed",
+  "hi": "97 में 96, 104 में 104, 110 में 109 पास"
+ },
+ "d.g3": {
+  "en": "D. Teaching staff",
+  "hi": "घ. शिक्षक"
+ },
+ "d.3.0": {
+  "en": "Principal",
+  "hi": "प्रधानाचार्य"
+ },
+ "d.3.0.v": {
+  "en": "1",
+  "hi": "1"
+ },
+ "d.3.1": {
+  "en": "Teachers: PGT 14, TGT 22, PRT 26",
+  "hi": "शिक्षक: पीजीटी 14, टीजीटी 22, पीआरटी 26"
+ },
+ "d.3.1.v": {
+  "en": "62",
+  "hi": "62"
+ },
+ "d.3.2": {
+  "en": "Teachers for each section",
+  "hi": "प्रति सेक्शन शिक्षक"
+ },
+ "d.3.2.v": {
+  "en": "1.5",
+  "hi": "1.5"
+ },
+ "d.3.3": {
+  "en": "Special educator",
+  "hi": "विशेष शिक्षक"
+ },
+ "d.3.3.v": {
+  "en": "1",
+  "hi": "1"
+ },
+ "d.3.4": {
+  "en": "Counsellor and wellness teacher",
+  "hi": "परामर्शदाता और स्वास्थ्य शिक्षक"
+ },
+ "d.3.4.v": {
+  "en": "1",
+  "hi": "1"
+ },
+ "d.g4": {
+  "en": "E. School infrastructure",
+  "hi": "ङ. स्कूल भवन"
+ },
+ "d.4.0": {
+  "en": "Campus area",
+  "hi": "परिसर"
+ },
+ "d.4.0.v": {
+  "en": "8,200 square metres",
+  "hi": "8,200 वर्ग मीटर"
+ },
+ "d.4.1": {
+  "en": "Classrooms, 48 sq m each",
+  "hi": "कक्षाएँ, प्रत्येक 48 वर्ग मी."
+ },
+ "d.4.1.v": {
+  "en": "46",
+  "hi": "46"
+ },
+ "d.4.2": {
+  "en": "Laboratories and computer labs",
+  "hi": "प्रयोगशालाएँ और कंप्यूटर लैब"
+ },
+ "d.4.2.v": {
+  "en": "6",
+  "hi": "6"
+ },
+ "d.4.3": {
+  "en": "Internet",
+  "hi": "इंटरनेट"
+ },
+ "d.4.3.v": {
+  "en": "Yes",
+  "hi": "हाँ"
+ },
+ "d.4.4": {
+  "en": "Girls' toilets, boys' toilets, accessible toilets",
+  "hi": "लड़कियों, लड़कों और दिव्यांग शौचालय"
+ },
+ "d.4.4.v": {
+  "en": "18, 16, 4",
+  "hi": "18, 16, 4"
+ },
+ "d.4.5": {
+  "en": "Video of the inspection",
+  "hi": "निरीक्षण का वीडियो"
+ },
+ "d.4.5.v": {
+  "en": "",
+  "hi": ""
+ },
+ "p.h": {
+  "en": "Kachnar School in plain text",
+  "hi": "कचनार स्कूल, सादे रूप में"
+ },
+ "p.intro": {
+  "en": "Everything from the school day on one page, for slow phones, screen readers and people in a hurry.",
+  "hi": "स्कूल के दिन की सारी जानकारी एक पेज पर: धीमे फ़ोन, स्क्रीन रीडर और जल्दी वालों के लिए।"
+ },
+ "p.times": {
+  "en": "Timings",
+  "hi": "समय"
+ },
+ "p.winter": {
+  "en": "Winter: first bell 8:00, last bell 1:40.",
+  "hi": "सर्दी: पहली घंटी 8:00, आखिरी घंटी 1:40।"
+ },
+ "p.summer": {
+  "en": "Summer: first bell 7:30, last bell 1:10.",
+  "hi": "गर्मी: पहली घंटी 7:30, आखिरी घंटी 1:10।"
+ },
+ "p.bus": {
+  "en": "Bus areas and winter pick-up",
+  "hi": "बस के इलाके और सर्दी का समय"
+ },
+ "p.qa": {
+  "en": "What parents write in the diary",
+  "hi": "अभिभावक डायरी में क्या लिखते हैं"
+ },
+ "p.study": {
+  "en": "What children study",
+  "hi": "बच्चे क्या पढ़ते हैं"
+ },
+ "p.n25": {
+  "en": "Nursery to Class 2",
+  "hi": "नर्सरी से कक्षा 2"
+ },
+ "p.n37": {
+  "en": "Class 3 to 7",
+  "hi": "कक्षा 3 से 7"
+ },
+ "p.n812": {
+  "en": "Class 8 to 12",
+  "hi": "कक्षा 8 से 12"
+ },
+ "p.reach": {
+  "en": "Reach us",
+  "hi": "संपर्क"
+ },
+ "o.h": {
+  "en": "Enquiry board",
+  "hi": "पूछताछ बोर्ड"
+ },
+ "o.intro": {
+  "en": "What the school office sees. Slips sent from this browser land here, among samples.",
+  "hi": "स्कूल कार्यालय को यह दिखता है। इस ब्राउज़र से भेजी पर्चियाँ नमूनों के साथ यहाँ आती हैं।"
+ },
+ "o.new": {
+  "en": "New",
+  "hi": "नई"
+ },
+ "o.called": {
+  "en": "Called",
+  "hi": "फ़ोन किया"
+ },
+ "o.visited": {
+  "en": "Visited",
+  "hi": "देखने आए"
+ },
+ "o.admitted": {
+  "en": "Admitted",
+  "hi": "प्रवेश हुआ"
+ },
+ "o.later": {
+  "en": "Not now",
+  "hi": "अभी नहीं"
+ },
+ "o.late": {
+  "en": "Not called for a day",
+  "hi": "एक दिन से फ़ोन नहीं"
+ },
+ "o.move": {
+  "en": "Move to",
+  "hi": "यहाँ रखें"
+ },
+ "o.most": {
+  "en": "Asked about most",
+  "hi": "सबसे ज़्यादा पूछी गई"
+ },
+ "o.wait": {
+  "en": "waiting for a call",
+  "hi": "फ़ोन के इंतज़ार में"
+ },
+ "o.empty": {
+  "en": "Nothing here",
+  "hi": "यहाँ कुछ नहीं"
+ },
+ "o.wants": {
+  "en": "Wants",
+  "hi": "चाहते हैं"
+ },
+ "o.best": {
+  "en": "Best time",
+  "hi": "सही समय"
+ },
+ "o.sample": {
+  "en": "sample",
+  "hi": "नमूना"
+ },
+ "o.ago.h": {
+  "en": "{n} h ago",
+  "hi": "{n} घंटे पहले"
+ },
+ "o.ago.d": {
+  "en": "{n} days ago",
+  "hi": "{n} दिन पहले"
+ },
+ "o.reset": {
+  "en": "Put the samples back",
+  "hi": "नमूने वापस रखें"
+ },
+ "o.clear": {
+  "en": "Clear my slips from this browser",
+  "hi": "इस ब्राउज़र से मेरी पर्चियाँ हटाएँ"
+ },
+ "concept.s": {
+  "en": "Concept site",
+  "hi": "कॉन्सेप्ट साइट"
+ },
+ "plain.s": {
+  "en": "Plain text",
+  "hi": "सादा पाठ"
+ },
+ "sample": {
+  "en": "sample school",
+  "hi": "नमूना स्कूल"
+ }
+}

@@ -1,0 +1,50 @@
+body { background: #cfe5f2; min-height: 100dvh; display: flex; flex-direction: column; }
+body::before { content: ""; position: absolute; z-index: -1; left: 0; right: 0; top: 0; height: clamp(15rem, 46vh, 27rem); background: var(--pic) center 62% / cover; }
+.fees { --pic: url("/day/p7.webp"); } .admissions { --pic: url("/day/p1.webp"); } .visit { --pic: url("/day/p0.webp"); } .disclosure { --pic: url("/day/p2.webp"); } .office { --pic: url("/day/p5.webp"); } .plain::before { display: none; } .plain { background: #fff; }
+.top { display: flex; align-items: flex-start; gap: 0.5rem; padding: 0.7rem 1.4rem 0; }
+.top .mark, .top .lang, .links a { background: #fffffff5; min-height: 2.9rem; display: flex; align-items: center; padding: 0.3rem 0.9rem 0.2rem; clip-path: polygon(0 0, 100% 3%, 99% 97%, 0.6% 100%); }
+.links { display: flex; margin: 0 auto; gap: 0.25rem; } .links a { color: var(--ink); text-decoration: none; font-weight: 600; white-space: nowrap; } .links a:hover { background: #e4eef5; } .links a[aria-current] { background: var(--red); color: #fff; }
+.top .note { flex: none; }
+main { position: relative; width: min(64rem, calc(100% - 2rem)); margin: clamp(7rem, 24vh, 14rem) auto 4rem; padding: clamp(1.6rem, 4vw, 3.4rem) clamp(1.2rem, 6vw, 5rem) 3rem; background: linear-gradient(90deg, #0000 calc(var(--m) - 1px), #e2614f73 0 calc(var(--m) + 1px), #0000 0), var(--white); --m: clamp(0.6rem, 3.4vw, 2.9rem); box-shadow: 0 2px 3px #14304c26, 0 30px 50px -26px #14304c80; }
+main::before { content: ""; position: absolute; left: 0; right: 0; bottom: 100%; height: 0.7rem; background: conic-gradient(from 135deg at 50% 0, #0000 90deg, var(--white) 0) 0 0 / 1.2rem 100%; background: linear-gradient(45deg, var(--white) 50%, #0000 0) 0 0 / 0.8rem 0.8rem repeat-x, linear-gradient(-45deg, var(--white) 50%, #0000 0) 0 0 / 0.8rem 0.8rem repeat-x; }
+h1 { font: 700 clamp(2.1rem, 5.4vw, 3.6rem)/1.12 var(--kid); color: var(--red); } html[lang="hi"] h1 { line-height: 1.4; }
+.lead { font-size: 1.25rem; line-height: 1.45; max-width: 36rem; margin: 0.4rem 0 2rem; }
+main h2 { font: 700 1.6rem/1.3 var(--kid); margin: 2.4rem 0 0.5rem; } main h3 { font-size: 1.15rem; margin: 1.4rem 0 0.2rem; } main p { max-width: 42rem; }
+.grid { width: 100%; border-collapse: collapse; } .grid th, .grid td { text-align: left; padding: 0.55rem 0.6rem 0.42rem 0; border-bottom: 1px solid var(--rule); font-variant-numeric: tabular-nums; } .grid td, .grid thead th + th { text-align: right; padding-right: 0; } .grid thead th { color: var(--soft); font-weight: 600; line-height: 1.25; } .grid tbody th { font-weight: 650; }
+
+.form table { width: 100%; border-collapse: collapse; } .form th, .form td { text-align: left; vertical-align: top; padding: 0.5rem 0.8rem 0.35rem 0; border-bottom: 1px solid var(--rule); } .form th { width: 46%; } .form tr > :first-child { width: 2rem; color: var(--soft); }
+@media (min-width: 60rem) { .fees main { width: min(76rem, calc(100% - 2rem)); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 4rem; } .under h2:first-child { margin-top: 0; } }
+
+/* fees: the bill lies on the page */
+.ledger .bill { max-width: 32rem; padding: 1.4rem 1.6rem 1.1rem; background: #fdf3cd; box-shadow: var(--cut); transform: rotate(-0.6deg); } .bill select { background: #fff; }
+
+/* admissions: footsteps */
+.trail { display: grid; gap: 0; margin: 0 0 1rem; counter-reset: s; } .trail li { counter-increment: s; position: relative; padding: 0.2rem 0 1.8rem 4.2rem; max-width: 36rem; } .trail li:nth-child(even) { margin-left: clamp(0rem, 12vw, 10rem); }
+.trail li::before { content: counter(s); position: absolute; left: 0; top: 0; width: 3rem; height: 3rem; display: grid; place-items: center; padding-top: 0.2rem; font: 700 1.6rem/1 var(--kid); background: var(--c, var(--sun)); clip-path: polygon(8% 0, 96% 6%, 100% 92%, 4% 100%); }
+.trail li:nth-child(2) { --c: #a9d58e; } .trail li:nth-child(3) { --c: #9fd0ec; } .trail li:nth-child(4) { --c: #f6b3bd; } .trail li:nth-child(5) { --c: #ffa869; }
+.trail li:not(:last-child)::after { content: ""; position: absolute; left: 1.45rem; top: 3.4rem; bottom: 0.3rem; border-left: 3px dashed var(--rule); }
+.trail h3, .trail b { font-size: 1.25rem; margin: 0; display: block; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 1.6rem; } .two > * { padding: 1.3rem 1.5rem; } .two h2 { margin-top: 0; } .pad { background: linear-gradient(#0000 calc(2.9rem - 1px), var(--rule) 0) 0 3.6rem / 100% 2.9rem, #fff; box-shadow: var(--cut); transform: rotate(-0.5deg); } .calendar { background: #e6f2dc; box-shadow: var(--cut); transform: rotate(0.5deg); }
+dl dt { font-weight: 650; } .calendar dl > div, .dates > div { display: flex; justify-content: space-between; gap: 1rem; padding: 0.4rem 0; border-bottom: 1px dashed #14304c40; } .calendar dd, .dates dd { text-align: right; }
+
+/* visit: the slip is the page */
+.slipbox { max-width: 44rem; padding: 1.5rem 1.6rem; background: #fdf3cd; box-shadow: var(--cut); } .slipbox h2 { margin: 0 0 0.8rem; } .slipbox h2:focus { outline: 0; box-shadow: none; }
+
+.plain main { background: #fff; box-shadow: none; margin-top: 1rem; } .plain main::before { display: none; } .plain h1, .plain h2 { font-family: Anek, sans-serif; color: var(--ink); } .plain ol, .plain ul { padding-left: 1.3rem; list-style: revert; } .qa dt { margin-top: 0.9rem; } .plain main > p, .plain li { margin-top: 0.4rem; }
+
+/* the office's cork */
+.office main { width: min(100rem, calc(100% - 2rem)); padding-inline: clamp(1rem, 3vw, 2.6rem); --m: -1rem; } .counts { font-size: 1.15rem; margin-bottom: 0.8rem; }
+.cork { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.8rem; padding: 1rem; margin-bottom: 1.2rem; background: radial-gradient(#a8733c55 1px, #0000 1.6px) 0 0 / 7px 9px, radial-gradient(#f4d5a855 1px, #0000 1.6px) 3px 4px / 11px 8px, #d3a066; box-shadow: inset 0 3px 10px #5b371455; }
+.col h2 { font: 700 1.15rem/1.3 Anek, sans-serif; margin: 0 0 0.6rem; padding: 0.3rem 0.7rem 0.15rem; background: var(--ink); color: #fff; } .none { color: #4a2d10; }
+.pinned { position: relative; background: #fff; padding: 1.1rem 0.9rem 0.8rem; margin-bottom: 0.8rem; box-shadow: var(--cut); font-size: 0.95rem; line-height: 1.4; overflow-wrap: anywhere; } .pinned:nth-child(odd) { transform: rotate(-0.7deg); } .pinned:nth-child(3n) { transform: rotate(0.8deg); }
+.pinned::before { content: ""; position: absolute; top: 0.3rem; left: 50%; width: 0.7rem; height: 0.7rem; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #9fd0ec, var(--deep) 60%); } .pinned.late { background: #fdf0c8; } .pinned.late::before { background: radial-gradient(circle at 35% 30%, #ff9a8a, var(--red) 60%); }
+.pinned h3 { margin: 0; font-size: 1.1rem; } .ref { font-weight: 650; } .ref small { font-weight: 400; color: var(--soft); } .warn { color: #a92c1c; font-weight: 650; } .smp { background: #e4eef5; padding: 0 0.35rem; } .mv { margin-top: 0.4rem; } .mv select { min-height: 2.75rem; width: 100%; background: #f1f6fa; border: 1px solid var(--rule); border-radius: 0; padding: 0 0.4rem; }
+
+.end { margin-top: auto; background: #fff; padding: 1.4rem 1.6rem; font-size: 0.95rem; } .end nav { display: flex; flex-wrap: wrap; gap: 0 1.6rem; } .end a { color: var(--ink); display: inline-block; padding: 0.55rem 0; } .end p { color: var(--soft); max-width: none; }
+
+@media (max-width: 64rem) { .cork { display: flex; overflow-x: auto; scroll-snap-type: x proximity; } .col { flex: 0 0 min(17rem, 76vw); scroll-snap-align: start; } }
+@media (max-width: 56rem) {
+  .top { flex-wrap: wrap; padding: 0.7rem 0.7rem 0; } .top .lang { margin-left: auto; } .links { order: 9; width: 100%; margin: 0; } .links a { flex: 1; justify-content: center; padding-inline: 0.3rem; font-size: min(0.98rem, 3.7vw); }
+  main { width: calc(100% - 1.2rem); margin-top: 7.5rem; } .two { grid-template-columns: 1fr; margin-inline: -0.4rem; } .ledger .bill, .slipbox { padding: 1.1rem; margin-inline: -0.4rem; } .trail li { padding-left: 3.7rem; } .trail li:nth-child(even) { margin-left: 0; }
+}
+@media print { .top, .end, body::before { display: none; } body { background: #fff; } main { margin: 0; box-shadow: none; } }

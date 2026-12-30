@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="%lang%" data-root="%up%">
+  <head>
+<!-- part head -->
+    <title>{{p.h}} | {{name}}</title>
+    <meta name="description" content="{{p.intro}}" />
+    <script type="module" src="%up%src/page.js"></script>
+  </head>
+  <body class="inner plain">
+<!-- part top -->
+    <main>
+      <h1>{{p.h}}</h1>
+      <p class="lead">{{p.intro}}</p>
+      <p>{{s0.fact}}</p>
+      <h2>{{p.times}}</h2><p>{{p.winter}} {{p.summer}} {{s2.fact}}</p>
+      <h2>{{f.h}}</h2>
+      <table class="grid"><thead><tr><th scope="col">{{f.class}}</th><th scope="col">{{f.col.first}}</th><th scope="col">{{f.col.next}}</th></tr></thead><tbody>
+<!-- list fees -->
+      </tbody></table><p>{{f.note}} {{f.rte.t}}</p>
+      <h2>{{p.study}}</h2>
+<!-- list study -->
+      <p>{{s4.b.hold}}. {{s4.c.hold}}</p>
+      <h2>{{a.h}}</h2><ol>
+<!-- list steps -->
+      </ol><h3>{{a.papers}}</h3><ul>
+<!-- list papersPlain -->
+      </ul><h3>{{a.dates}}</h3><dl class="dates">
+<!-- list dates -->
+      </dl><p>{{a.age}}: {{a.age.t}}</p>
+      <h2>{{p.bus}}</h2>
+      <table class="grid"><tbody>
+<!-- list buses -->
+      </tbody></table><p>{{s6.woman}}</p>
+      <h2>{{p.qa}}</h2><dl class="qa">
+<!-- list diary -->
+      </dl><p>{{s5.menu}}</p>
+      <h2>{{p.reach}}</h2><p>{{s7.where}}. {{t.call.t}}. <a href="%home%visit/">{{visit}}</a></p>
+    </main>
+<!-- part end -->
+  </body>
+</html>

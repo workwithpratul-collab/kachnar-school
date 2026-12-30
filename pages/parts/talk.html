@@ -1,0 +1,17 @@
+    <datalist id="areas"><!-- list areas --></datalist>
+    <dialog class="sheet talk" id="talk" aria-labelledby="talk-h">
+      <form method="dialog"><button class="shut" aria-label="{{close}}">×</button></form>
+      <h2 id="talk-h">{{t.h}}</h2>
+      <p class="closed" data-closed hidden>{{t.closed}}</p>
+      <div class="ways">
+        <button type="button" data-way="call"><b>{{t.call}}</b><span>{{t.call.t}}</span></button>
+        <button type="button" data-way="wa"><b>{{t.wa}}</b><span>{{t.wa.t}}</span></button>
+        <button type="button" data-way="ask"><b>{{t.ask}}</b><span>{{t.ask.t}}</span></button>
+        <button type="button" data-way="visit"><b>{{t.visit}}</b><span>{{t.visit.t}}</span></button>
+      </div>
+      <p class="small" data-demo role="status"></p>
+    </dialog>
+    <dialog class="sheet slip" id="ask" aria-labelledby="ask-h">
+      <form method="dialog"><button class="shut" aria-label="{{close}}">×</button></form>
+      <div data-slip></div>
+    </dialog>

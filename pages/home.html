@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="%lang%" data-root="%up%" class="wait">
+  <head>
+<!-- part head -->
+    <title>{{site.title}}</title>
+    <meta name="description" content="{{site.desc}}" />
+    <meta property="og:title" content="{{site.title}}" />
+    <meta property="og:description" content="{{site.desc}}" />
+    <meta property="og:image" content="https://workwithpratul-collab.github.io/kachnar-school/share.jpg" />
+    <noscript><meta http-equiv="refresh" content="0; url=%home%plain/" /></noscript>
+    <link rel="preload" href="%up%day/s0.bin" as="fetch" crossorigin />
+    <script type="module" src="%up%src/day.js"></script>
+  </head>
+  <body class="day">
+    <canvas id="world" aria-hidden="true"></canvas>
+    <header class="peg">
+      <a class="skip" href="%home%plain/">{{skip}}</a>
+      <a class="mark" href="#s0" data-go="0" aria-label="{{name}}"><!-- part mark --><span>{{name}}</span></a>
+      <nav class="strip" aria-label="{{table}}">
+        <ol>
+<!-- list strip -->
+        </ol>
+      </nav>
+      <button class="now" type="button" data-table aria-haspopup="dialog"><time></time><span></span><i class="sr">, {{table.open}}</i></button>
+      <a class="lang" href="%other%" hreflang="%otherlang%" lang="%otherlang%" aria-label="{{lang.label}}" data-lang>{{lang.other}}</a>
+      <button class="note" type="button" data-talk aria-haspopup="dialog"><span>{{t.short}}</span></button>
+    </header>
+
+    <main>
+      <section class="stop" id="s0" data-stop="0" aria-labelledby="h0">
+        <p class="on board-name" data-at="name" aria-hidden="true">{{name}}</p>
+        <div class="line">
+          <h1 id="h0" class="kid">{{s0.kid}}</h1>
+          <p>{{s0.fact}}</p>
+        </div>
+      </section>
+
+      <section class="stop" id="s1" data-stop="1" aria-labelledby="h1">
+        <p class="on sign" data-at="sign" aria-hidden="true">{{s1.door}}</p>
+        <div role="group" aria-label="{{s1.pick}}">
+<!-- list classes -->
+        </div>
+        <div class="line">
+          <h2 id="h1" class="kid">{{s1.kid}}</h2>
+          <p role="status" data-height>{{s1.fact}}</p>
+        </div>
+      </section>
+
+      <section class="stop" id="s2" data-stop="2" aria-labelledby="h2">
+        <div class="on banner" data-at="banner">
+          <p class="kid">{{s2.good}}</p>
+          <div class="pick" role="group" aria-label="{{s2.which}}">
+            <button type="button" data-season="winter" aria-pressed="true">{{s2.winter}}</button>
+            <button type="button" data-season="summer" aria-pressed="false">{{s2.summer}}</button>
+          </div>
+        </div>
+        <p class="on placard" data-at="b0"><b data-first>8:00</b><span>{{s2.b0}}</span></p>
+        <p class="on placard" data-at="b1"><b data-last>1:40</b><span>{{s2.b1}}</span></p>
+        <p class="on placard" data-at="b2"><b>1,240</b><span>{{s2.b2}}</span></p>
+        <div class="line">
+          <h2 id="h2" class="kid">{{s2.kid}}</h2>
+          <p>{{s2.fact}}</p>
+        </div>
+      </section>
+
+      <section class="stop" id="s3" data-stop="3" aria-labelledby="h3">
+        <div class="on chalk" data-at="board" role="status"><p class="chalk-h"></p><ul></ul></div>
+        <span class="on card" data-at="l0" aria-hidden="true">क</span><span class="on card" data-at="l1" aria-hidden="true">A</span><span class="on card" data-at="l2" aria-hidden="true">3</span><span class="on card" data-at="l3" aria-hidden="true">ख</span><span class="on card" data-at="l4" aria-hidden="true">B</span>
+        <button class="on thing tagged" data-at="t0" data-thing="0"><span>{{s3.i0}}</span></button>
+        <button class="on thing tagged" data-at="t1" data-thing="1"><span>{{s3.i1}}</span></button>
+        <button class="on thing tagged" data-at="t2" data-thing="2"><span>{{s3.i2}}</span></button>
+        <div class="line">
+          <h2 id="h3" class="kid">{{s3.kid}}</h2>
+          <p>{{s3.fact}}</p>
+        </div>
+      </section>
+
+      <section class="stop" id="s4" data-stop="4" aria-labelledby="h4">
+        <h2 id="h4" class="sr">{{s4}}</h2>
+        <div data-kind="a">
+          <span class="on cube" data-at="k0" aria-hidden="true">क</span><span class="on cube" data-at="k1" aria-hidden="true">ख</span><span class="on cube" data-at="k2" aria-hidden="true">ग</span><span class="on cube" data-at="k3" aria-hidden="true">घ</span><span class="on cube" data-at="k4" aria-hidden="true">ङ</span>
+          <div class="line">
+            <p class="kid">{{s4.a.kid}}</p>
+            <p role="status" data-blocks>{{s4.a.fact}}</p>
+            <button type="button" class="tab" data-block>{{s4.a.do}}</button>
+          </div>
+        </div>
+        <div data-kind="b" hidden>
+          <p class="on shelf" data-at="banner" role="status" data-shelf>{{s4.b.hold}}</p>
+<!-- list books -->
+          <div class="line">
+            <p class="kid">{{s4.b.kid}}</p>
+            <p>{{s4.b.fact}}</p>
+          </div>
+        </div>
+        <div data-kind="c" hidden>
+          <p class="on poster" data-at="banner" role="status" data-mix>{{s4.c.board}}</p>
+<!-- list jars -->
+          <div class="line">
+            <p class="kid">{{s4.c.kid}}</p>
+            <p>{{s4.c.fact}} {{s4.c.hold}}</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="stop" id="s5" data-stop="5" aria-labelledby="h5">
+        <button class="on thing" data-at="tiffin" data-tiffin aria-pressed="false"><span class="sr">{{s5.tiffin}}</span></button>
+        <div class="on diary" data-at="left"><b>{{s5.parent}}</b><!-- list diaryPages --></div>
+        <div class="on diary reply" data-at="right" aria-live="polite"><b>{{s5.school}}</b><!-- list answers --></div>
+        <div class="line">
+          <h2 id="h5" class="kid">{{s5.kid}}</h2>
+          <p role="status" data-menu>{{s5.fact}}</p>
+          <div class="read" data-read aria-live="polite" hidden><p class="ask"></p><p class="reply"></p></div>
+          <button type="button" class="tab" data-turn>{{s5.next}}</button>
+        </div>
+      </section>
+
+      <section class="stop" id="s6" data-stop="6" aria-labelledby="h6">
+        <div class="on stand" data-at="stop" role="status" data-stand><b>{{s6.sign}}</b></div>
+        <p class="on side" data-at="bus" aria-hidden="true">{{name}}</p>
+        <div class="line">
+          <h2 id="h6" class="kid">{{s6.kid}}</h2>
+          <p>{{s6.fact}}</p>
+          <form class="area" data-area>
+            <label class="sr" for="area">{{s6.label}}</label>
+            <input id="area" list="areas" autocomplete="off" placeholder="{{s6.label}}" />
+            <button class="tab">{{s6.go}}</button>
+          </form>
+        </div>
+      </section>
+
+      <section class="stop" id="s7" data-stop="7" aria-labelledby="h7">
+        <button class="on paper" data-at="s0" data-slip="0"><span>{{s7.p0}}</span></button>
+        <button class="on paper" data-at="s1" data-slip="1"><span>{{s7.p1}}</span></button>
+        <button class="on paper" data-at="s2" data-slip="2"><span>{{s7.p2}}</span></button>
+        <p class="on tagname" data-at="tag" data-tag>{{s7.tag}}</p>
+        <div class="line">
+          <h2 id="h7" class="kid" data-bye>{{s7.kid}}</h2>
+          <p>{{s7.fact}}</p>
+          <p class="where">{{s7.where}} <a href="https://www.openstreetmap.org/#map=12/21.2514/81.6296">{{s7.map}}</a></p>
+        </div>
+      </section>
+    </main>
+
+    <div class="ring">
+      <button type="button" class="prev" data-prev><span>{{back}}</span></button>
+      <button type="button" class="bell" data-next><img src="%up%bell.webp" alt="" width="180" height="200" /><span class="to"><small></small><b>{{ring.first}}</b></span></button>
+    </div>
+    <p class="sr" role="status" data-say></p>
+    <footer class="foot">
+      <a href="%home%disclosure/">{{mpd}}</a>
+      <a href="%home%plain/">{{plain.s}}</a>
+      <span class="more"><a href="%home%fees/">{{fees}}</a> <a href="%home%admissions/">{{adm}}</a> <a href="%home%office/">{{office}}</a></span>
+      <span class="tiny">{{concept.s}}<span class="by">, {{sample}}. {{made}} <a href="https://pratul.dev">pratul.dev</a></span></span>
+    </footer>
+
+    <dialog class="sheet table" id="table" aria-labelledby="table-h">
+      <form method="dialog"><button class="shut" aria-label="{{close}}">×</button></form>
+      <h2 id="table-h">{{table}}</h2>
+      <ol>
+<!-- list strip -->
+      </ol>
+      <p class="also"><a href="%home%fees/">{{fees}}</a> <a href="%home%admissions/">{{adm}}</a> <a href="%home%visit/">{{visit}}</a> <a href="%home%disclosure/">{{mpd}}</a> <a href="%home%plain/">{{plain}}</a> <a href="%home%office/">{{office}}</a></p>
+      <p class="small">{{concept}} {{made}} <a href="https://pratul.dev">pratul.dev</a></p>
+    </dialog>
+    <dialog class="sheet bill" id="p0" aria-labelledby="p0-h">
+      <form method="dialog"><button class="shut" aria-label="{{close}}">×</button></form>
+      <h2 id="p0-h">{{f.h}}</h2>
+<!-- part bill -->
+      <p><a href="%home%fees/">{{f.see}}</a></p>
+    </dialog>
+    <dialog class="sheet list" id="p1" aria-labelledby="p1-h">
+      <form method="dialog"><button class="shut" aria-label="{{close}}">×</button></form>
+      <h2 id="p1-h">{{a.papers}}</h2>
+      <ul class="ticks">
+<!-- list papers -->
+      </ul>
+      <p class="small">{{a.tick}}</p>
+      <p><a href="%home%admissions/">{{a.h}}</a></p>
+    </dialog>
+<!-- part talk -->
+  </body>
+</html>

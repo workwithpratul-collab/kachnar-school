@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="%lang%" data-root="%up%">
+  <head>
+<!-- part head -->
+    <title>{{f.h}} | {{name}}</title>
+    <meta name="description" content="{{f.intro}}" />
+    <script type="module" src="%up%src/page.js"></script>
+  </head>
+  <body class="inner fees">
+<!-- part top -->
+    <main>
+      <div class="ledger">
+        <h1>{{f.h}}</h1>
+        <p class="lead">{{f.intro}}</p>
+<!-- part bill -->
+      </div>
+      <div class="under">
+        <h2>{{f.all}}</h2>
+        <table class="grid"><thead><tr><th scope="col">{{f.class}}</th><th scope="col">{{f.col.first}}</th><th scope="col">{{f.col.next}}</th></tr></thead><tbody>
+<!-- list fees -->
+        </tbody></table>
+        <h2>{{f.rte}}</h2>
+        <p>{{f.rte.t}}</p>
+      </div>
+    </main>
+<!-- part end -->
+  </body>
+</html>
