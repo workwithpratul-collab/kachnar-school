@@ -82,12 +82,15 @@ export function startDay({ base, still }) {
   /** Drawn in full while nothing moves, whatever the device. */
   let sharp = false;
   let idle = 0;
+  let tries = 3;
   function size() {
     W = innerWidth;
     H = innerHeight;
     tall = W / H < 0.85;
     const r = Math.min(devicePixelRatio || 1, tall ? 2 : 1.75) * (sharp ? 1 : weak ? Math.min(0.75, quality) : quality);
-    world.size(Math.round(W * r), Math.round(H * r));
+    // never so coarse that it looks broken
+    const dots = Math.max(0.75, r);
+    world.size(Math.round(W * dots), Math.round(H * dots));
     for (const p of places.flat()) p.w = 0;
     dirty = true;
   }
@@ -238,7 +241,7 @@ export function startDay({ base, still }) {
     times.push(real);
     const mid = (/** @type {number} */ n) => (times.length < n ? 0 : (times.slice(-n).sort((a, b) => a - b)[n >> 1] ?? 0));
     const crawl = mid(5) > 110;
-    if ((crawl || mid(25) > 34) && quality > 0.45) {
+    if ((crawl || mid(25) > 38) && quality > 0.45) {
       const soft = world.soft;
       world.soft = 0;
       if (crawl || !soft) quality = Math.max(0.4, quality - (crawl ? 0.4 : 0.2));
@@ -271,6 +274,12 @@ export function startDay({ base, still }) {
     hurry();
     if (to === at) return;
     at = to;
+    // one bad moment while loading should not blur the whole day
+    if (quality < 1 && tries-- > 0) {
+      quality = Math.min(1, quality + 0.3);
+      times.length = 0;
+      size();
+    }
     dirty = true;
     world.load(scene(at)).catch(() => root.classList.add("late"));
     if (push) history.pushState(null, "", `#s${at}`);
