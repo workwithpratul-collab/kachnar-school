@@ -45,6 +45,8 @@ export function startStops(day) {
   });
   prev?.addEventListener("click", () => day?.go(day.at - 1));
   let told = false;
+  /** @type {ReturnType<typeof setTimeout>|undefined} */
+  let stay;
   day?.on((i) => {
     for (const a of marks) {
       if (Number(a.dataset.go) === i) a.setAttribute("aria-current", "step");
@@ -66,6 +68,9 @@ export function startStops(day) {
     if (prev) prev.hidden = i === 0;
     if (told && say) say.textContent = `${t(`s${i}.t`)}, ${t(`s${i}`)}`;
     told = true;
+    // a stop counts when the parent stays, not when they pass
+    clearTimeout(stay);
+    stay = setTimeout(() => (child.seen = [...child.seen, i]), 4000);
   });
   day?.ready();
   if (!day && now) {

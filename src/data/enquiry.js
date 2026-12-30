@@ -12,7 +12,7 @@ export function phone(v) {
   return /^[6-9]\d{9}$/.test(d) ? d : null;
 }
 
-/** @typedef {{ref:string, at:number, cls:number, area:string, want:string, name:string, phone:string, when:string, lang:string, day?:string, note?:string, stage:string, sample?:boolean}} Enquiry */
+/** @typedef {{ref:string, at:number, cls:number, area:string, want:string, name:string, phone:string, when:string, lang:string, day?:string, note?:string, stage:string, seen?:number[], sample?:boolean}} Enquiry */
 
 /** @param {number} n @param {number} year */
 export const ref = (n, year) => `KS-${String(year).slice(2)}-${String(n).padStart(4, "0")}`;

@@ -53,6 +53,7 @@ export function startBoard() {
       el("p", {}, `${CLASSES[e.cls][LANG]}, ${e.area}`),
       el("p", {}, `${t("o.wants")}: ${t(`want.${e.want}`)}${e.day ? `, ${e.day}` : ""}`),
       el("p", {}, `${e.phone}, ${t(`when.${e.when}`)}`),
+      ...(e.seen?.length ? [el("p", {}, `${t("o.seen")}: ${e.seen.map((i) => t(`s${i}`)).join(", ")}`)] : []),
       ...(late(e, now) ? [el("p", { class: "warn" }, t("o.late"))] : []),
       el("p", { class: "mv" }, el("label", { htmlFor: s.id }, t("o.move")), " ", s),
     );

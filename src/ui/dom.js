@@ -28,6 +28,13 @@ export const child = {
   set area(v) {
     put("kachnar-area", v);
   },
+  /** Stops where the parent stayed a while. */
+  get seen() {
+    return [...new Set((get("kachnar-stayed") ?? "").match(/[0-7]/g) ?? [])].sort().map(Number);
+  },
+  set seen(v) {
+    put("kachnar-stayed", v.join(""));
+  },
 };
 /** @param {string} k */
 function get(k) {

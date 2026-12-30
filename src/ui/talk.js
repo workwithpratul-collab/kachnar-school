@@ -106,6 +106,7 @@ export function slip(box, want) {
       }
       body.push(chips("when", (v.want === "visit" ? WHEN.slice(0, 2) : WHEN).map((w) => [w, t(`when.${w}`)]), v.when, (x) => (v.when = x)));
       body.push(el("p", { class: "ask-lang" }, t("q.lang")), chips("lang", [["en", t("q.en")], ["hi", t("q.hi")]], v.lang, (x) => (v.lang = x)));
+      if (child.seen.length) body.push(el("p", { class: "small" }, t("q.seen")));
     }
     const back = el("button", { type: "button", class: "plainly" }, t("back"));
     back.addEventListener("click", () => {
@@ -160,7 +161,7 @@ export function slip(box, want) {
   }
   function finish() {
     const num = phone(v.phone) ?? "";
-    const done = send({ cls: v.cls ?? 0, area: v.area.trim(), want: v.want, name: v.name.trim(), phone: num, when: v.when, lang: v.lang, day: v.want === "visit" ? v.day : undefined });
+    const done = send({ cls: v.cls ?? 0, area: v.area.trim(), want: v.want, name: v.name.trim(), phone: num, when: v.when, lang: v.lang, day: v.want === "visit" ? v.day : undefined, seen: child.seen.length ? child.seen : undefined });
     const text = [t("name"), `${t("ok.ref")}: ${done.ref}`, `${CLASSES[done.cls][LANG]}, ${done.area}`, `${t(`want.${done.want}`)}${done.day ? `, ${done.day}` : ""}`, `${done.name}, ${done.phone}`, t("concept")].join("\n");
     const save = el("a", { class: "tab", download: `${done.ref}.txt`, href: URL.createObjectURL(new Blob([text], { type: "text/plain;charset=utf-8" })) }, t("ok.save"));
     const h = el("h2", { id: inDialog ? "ask-h" : `${id}-h`, tabIndex: -1 }, t("ok.h"));

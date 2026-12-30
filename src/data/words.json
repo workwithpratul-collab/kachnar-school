@@ -160,8 +160,8 @@
   "hi": "ये मेरा स्कूल है।"
  },
  "s0.fact": {
-  "en": "A CBSE day school in Raipur, Nursery to Class 12. Admissions for 2027-28 are open.",
-  "hi": "रायपुर का सीबीएसई डे स्कूल, नर्सरी से कक्षा 12 तक। 2027-28 के प्रवेश खुले हैं।"
+  "en": "A CBSE day school in Raipur, Nursery to Class 12. Nursery forms for 2027-28 close on 31 January.",
+  "hi": "रायपुर का सीबीएसई डे स्कूल, नर्सरी से कक्षा 12 तक। 2027-28 के नर्सरी फ़ॉर्म 31 जनवरी तक।"
  },
  "s1.kid": {
   "en": "I grew three fingers this year!",
@@ -1386,5 +1386,17 @@
  "sample": {
   "en": "sample school",
   "hi": "नमूना स्कूल"
+ },
+ "o.seen": {
+  "en": "Stayed at",
+  "hi": "जहाँ रुके"
+ },
+ "q.seen": {
+  "en": "The office also sees which stops you stayed at.",
+  "hi": "कार्यालय यह भी देखता है कि आप किन पड़ावों पर रुके।"
+ },
+ "email": {
+  "en": "office@kachnar.example",
+  "hi": "office@kachnar.example"
  }
 }

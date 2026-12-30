@@ -78,16 +78,19 @@ export function startDay({ base, still }) {
     world.draw(paper.canvas);
   } else root.classList.remove("wait");
 
+  let quality = 1;
+  /** Drawn in full while nothing moves, whatever the device. */
+  let sharp = false;
+  let idle = 0;
   function size() {
     W = innerWidth;
     H = innerHeight;
     tall = W / H < 0.85;
-    const r = Math.min(devicePixelRatio || 1, tall ? 2 : 1.75) * (weak ? 0.75 : quality);
+    const r = Math.min(devicePixelRatio || 1, tall ? 2 : 1.75) * (sharp ? 1 : weak ? Math.min(0.75, quality) : quality);
     world.size(Math.round(W * r), Math.round(H * r));
     for (const p of places.flat()) p.w = 0;
     dirty = true;
   }
-  let quality = 1;
 
   /** @param {number} i @returns {View} */
   const view = (i) => VIEWS[scene(clamp(Math.round(i), 0, N - 1))][tall ? "tall" : "wide"];
@@ -213,7 +216,16 @@ export function startDay({ base, still }) {
       busy = true;
       if (m(now)) moves.delete(m);
     }
-    if (!busy) return;
+    if (busy) {
+      idle = 0;
+      if (sharp) {
+        sharp = false;
+        size();
+      }
+    } else if (!sharp && (quality < 1 || weak) && ++idle > 9) {
+      sharp = true;
+      size();
+    } else return;
     dirty = false;
     aim();
     const list = [];
@@ -222,14 +234,14 @@ export function startDay({ base, still }) {
     world.render(list);
     words();
     // a machine that cannot keep up gets fewer dots, then no soft focus
-    if (real <= 0 || real > 3000) return;
+    if (sharp || real <= 0 || real > 3000) return;
     times.push(real);
     const mid = (/** @type {number} */ n) => (times.length < n ? 0 : (times.slice(-n).sort((a, b) => a - b)[n >> 1] ?? 0));
     const crawl = mid(5) > 110;
-    if ((crawl || mid(25) > 34) && quality > 0.4) {
+    if ((crawl || mid(25) > 34) && quality > 0.45) {
       const soft = world.soft;
       world.soft = 0;
-      if (crawl || !soft) quality = Math.max(0.35, quality - (crawl ? 0.4 : 0.2));
+      if (crawl || !soft) quality = Math.max(0.4, quality - (crawl ? 0.4 : 0.2));
       size();
       times.length = 0;
     }

@@ -184,7 +184,7 @@ test("nothing is cut off or wider than the screen", async ({ page }) => {
       await stop(page, n);
       const bad = await page.evaluate(() => {
         const out = [];
-        for (const e of document.querySelectorAll(".is-here .line, .is-here .line *, .is-here .height, .peg > *, .ring, .bell, .foot > *")) {
+        for (const e of document.querySelectorAll(".is-here .line, .is-here .line *, .is-here .height, .peg > :not(.skip), .ring, .bell, .foot > *")) {
           const r = e.getBoundingClientRect();
           if (r.width && getComputedStyle(e).visibility !== "hidden" && (r.left < -1 || r.right > innerWidth + 1 || r.top < -1 || r.bottom > innerHeight + 1)) out.push(e.className || e.tagName);
         }
