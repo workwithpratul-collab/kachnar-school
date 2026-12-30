@@ -15,7 +15,8 @@ let day = null;
 try {
   if (!("DecompressionStream" in window)) throw new Error("old browser");
   day = startDay({ base: ROOT, still });
-} catch {
+} catch (e) {
+  root.dataset.why = String(e).slice(0, 300);
   // Without 3D the same day is a page of pictures and words.
   root.classList.remove("wait");
   root.classList.add("flat");

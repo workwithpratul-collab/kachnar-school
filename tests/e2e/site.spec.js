@@ -20,6 +20,12 @@ test("opens as a drawing, says nothing until the school stands, and a tap skips 
   await expect(page.getByRole("heading", { level: 1 })).toBeInViewport();
 });
 
+test("this browser can draw the paper world", async ({ page }) => {
+  await page.goto("/#s1");
+  await page.waitForTimeout(3000);
+  expect(await page.evaluate(() => document.documentElement.dataset.why ?? "")).toBe("");
+});
+
 test("the bell walks the whole day and the browser's back button walks it back", async ({ page }) => {
   await stop(page, 1);
   const bell = page.locator("[data-next]");

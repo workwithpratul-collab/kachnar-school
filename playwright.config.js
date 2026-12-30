@@ -14,7 +14,7 @@ export default defineConfig({
     ? [
         { name: "iphone", use: { ...devices["iPhone 15"] } },
         { name: "safari", use: { ...devices["Desktop Safari"] } },
-        { name: "firefox", use: { ...devices["Desktop Firefox"] } },
+        { name: "firefox", use: { ...devices["Desktop Firefox"], launchOptions: { firefoxUserPrefs: { "webgl.force-enabled": true } } } },
       ]
     : [
         { name: "desktop", use: { ...devices["Desktop Chrome"], launchOptions } },
